@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>178253564831-9149706usbor5mipfr09pvl9spb0604i.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.178253564831-9149706usbor5mipfr09pvl9spb0604i</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>178253564831-32h0ima06ke6hq9dng5ql1jbhi3uf4gj.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCF1oCMTAa3DtOCmzIixH2OW1CKLKf5tsk</string>
+	<key>GCM_SENDER_ID</key>
+	<string>178253564831</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.agencytheory.froop</string>
+	<key>PROJECT_ID</key>
+	<string>froop-proof</string>
+	<key>STORAGE_BUCKET</key>
+	<string>froop-proof.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:178253564831:ios:61ef7c4e245b101a59cbaa</string>
+	<key>DATABASE_URL</key>
+	<string>https://froop-proof-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
